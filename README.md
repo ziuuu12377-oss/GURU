@@ -1,0 +1,2 @@
+# GURU
+Ai for student
